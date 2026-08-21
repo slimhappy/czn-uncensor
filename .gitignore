@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+
+# PyInstaller 构建产物
+build/
+build_*/
+dist/
+dist_*/
+*.spec
+
+# 运行时生成的备份
+*.bak.*
+
+# 临时测试目录
+_exe_test*/
+_smoke/
